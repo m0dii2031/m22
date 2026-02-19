@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>السجل الإلكتروني - منصة متابعة الطلاب</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Cairo', sans-serif;
+        background-color: #f8fafc;
+      }
+      
+      /* Professional Print Styles */
+      @media print {
+        @page {
+          size: A4;
+          margin: 1cm;
+        }
+        
+        body {
+          background-color: white !important;
+          -webkit-print-color-adjust: exact !important;
+          print-color-adjust: exact !important;
+        }
+
+        aside, .no-print, button, nav, .sticky, .fixed {
+          display: none !important;
+        }
+
+        main {
+          margin-right: 0 !important;
+          padding: 0 !important;
+          width: 100% !important;
+        }
+
+        .print-container {
+          width: 100% !important;
+          max-width: none !important;
+          box-shadow: none !important;
+          border: none !important;
+          padding: 0 !important;
+          margin: 0 !important;
+        }
+
+        /* Force display of hidden print sections */
+        .print-only {
+          display: block !important;
+        }
+
+        .report-card {
+          border: 1px solid #e2e8f0 !important;
+          border-radius: 1rem !important;
+          box-shadow: none !important;
+          break-inside: avoid;
+          margin-bottom: 2rem !important;
+        }
+
+        .page-break {
+          page-break-before: always;
+        }
+
+        table {
+          width: 100% !important;
+          border-collapse: collapse !important;
+        }
+
+        th, td {
+          border: 1px solid #f1f5f9 !important;
+        }
+
+        /* Ensure images and colors print correctly */
+        img {
+          -webkit-print-color-adjust: exact;
+        }
+      }
+
+      /* Non-print visual for print-only sections */
+      .print-only {
+        display: none;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "recharts": "https://esm.sh/recharts@^3.7.0",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
